@@ -2,7 +2,9 @@
 [Godot Docs Introduction to the animation features](https://docs.godotengine.org/en/4.0/tutorials/animation/introduction.html#introduction-to-the-animation-features)
 
 ## Walkthrough
-The goal is to get a simple non-animated sprite image on the screen and create a keyframe animation for it. This step requires *no* coding.
+The goal is to get a simple non-animated sprite image on the screen and create a keyframe animation for it. This step requires *no* coding. At the end we should have something like this:
+
+[AnimationComplete.webm](https://user-images.githubusercontent.com/771847/227768633-e6efcf3f-efc3-48db-ae1e-a7c9f4322c21.webm)
 
 1. Create a new scene and choose **2D Scene**
 1. Press **F2** and name this "Animation Scene" or however you want to name your scene
