@@ -1,5 +1,7 @@
+## Documentation
 [Godot Docs Introduction to the animation features](https://docs.godotengine.org/en/4.0/tutorials/animation/introduction.html#introduction-to-the-animation-features)
 
+## Walkthrough
 The goal is to get a simple non-animated sprite image on the screen and create a keyframe animation for it.
 
 1. Create a new scene and choose **2D Scene**
