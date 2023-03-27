@@ -1,0 +1,10 @@
+## Documentation
+
+[Tile Sets](https://docs.godotengine.org/en/stable/tutorials/2d/using_tilesets.html)
+are groups of graphics that are split up into rectangles that can be put together to build a 2D game world.
+
+[Tile Maps](https://docs.godotengine.org/en/stable/tutorials/2d/using_tilemaps.html)
+are game worlds are populated with Tile Set graphics.
+
+## Walkthrough
+_**ToDo: show how to find a tileset, load it into the game, and draw a background**_
