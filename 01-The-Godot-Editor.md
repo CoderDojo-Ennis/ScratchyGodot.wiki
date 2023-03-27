@@ -2,6 +2,8 @@
 
 [Godot Docs description of the editor features](https://docs.godotengine.org/en/4.0/getting_started/introduction/first_look_at_the_editor.html)
 
+[Interface Tour](https://www.kodeco.com/37604834-godot-4-getting-started#toc-anchor-002)
+
 ## Walkthrough
 1. [Install the latest version of Godot](https://godotengine.org/download/windows/) (currently 4). If this fails, try the following:
    * Download my [Godot Launcher](https://github.com/GeekyMonkey/GodotLauncher/releases/download/V1.0/GodotLauncher.exe) app to the same folder where your godot exe files are located. Run the launcher and it will try to run Godot with different settings that may work.
