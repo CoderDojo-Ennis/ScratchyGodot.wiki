@@ -8,5 +8,7 @@ are game worlds are populated with Tile Set graphics.
 
 [Video Walktrough](https://youtu.be/Luf2Kr5s3BM?t=2447) Sprout Lands by Chris' Tutorials
 
+[Create an animated tile](https://www.youtube.com/watch?v=AO-pqAvzowk)
+
 ## Walkthrough
 _**ToDo: show how to find a tileset, load it into the game, and draw a background**_
