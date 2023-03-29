@@ -32,7 +32,7 @@ func _physics_process(delta):
 	pass
 ```
 
-1. We'll make a function to process the keyboard input and move the player.  We'll also need to declare a Speed variable for the movement, and in the _physics_process() function we'll call the input function, and then call ```move_and_slide()``` to let the physics engine do it's job. When we add these to our script it should look like this:
+4. We'll make a function to process the keyboard input and move the player.  We'll also need to declare a Speed variable for the movement, and in the _physics_process() function we'll call the input function, and then call ```move_and_slide()``` to let the physics engine do it's job. When we add these to our script it should look like this:
 
 ```gdscript
 extends CharacterBody2D
@@ -73,7 +73,8 @@ If you play the *PlayerMovement* (stage) scene, you can move your player using t
 @onready var animationPlayer = $AnimationPlayer
 ```
 This will make it so that our Player node that the script is attached to can interact with the AnimationPlayer inside of it.  We use the $ to signify that this is the name of a child node.
-1. Add a function that will play the correct animation based on the player's movement velocity. Like this:
+
+3. Add a function that will play the correct animation based on the player's movement velocity. Like this:
 ```gdscript
 func updateAnimation():
 	if velocity.length() == 0:
@@ -87,8 +88,7 @@ func updateAnimation():
 	else:
 		animationPlayer.play("WalkDown")
 ```
-
-1. Call that function inside the _physics_process function which should now look like this
+4. Call that function inside the _physics_process function which should now look like this
 ```gdscript
 func _physics_process(delta):
 	handleInput()
