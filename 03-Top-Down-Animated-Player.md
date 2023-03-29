@@ -17,6 +17,39 @@
 Time for some code! 
 1. In the Player prefab scene right click the root "Player" node and choose **Attach Node Script**.  In Godot, each node can have one script.  By default it will create a script based on the type of node. In this case it's a CharacterBody2D node, so it's going to create a character basic movement script.  Press **Create** to accept this.
 1. The code editor will open with the default script already in place. Unfortunately this won't do us any good, since it's actually the code for a side scrolling platformer character, not a top-down character.  So delete all of the code except for the first line.  The top line says ```extends CharacterBody2D``` This indicates the type of node the script is attached to.
+1. Our code is going to have 2 functions. The _ready function runs when the Player prefab is added to the stage.  And the _process function runs 60 times per second.  This is how they compare to a scratch script:
+
+![image](https://user-images.githubusercontent.com/771847/228667099-9a0f765b-4c3d-4fa6-b229-1fce0c19460b.png)
+```gdscript
+extends CharacterBody2D
+
+func _ready():
+	pass
+
+func _physics_process(delta):
+	pass
+```
+
+1. We'll make a function to process the keyboard input and move the player.  We'll also need to declare a Speed variable for the movement, and in the _physics_process() function we'll call the input function, and then call ```move_and_slide()``` to let the physics engine do it's job. When we add these to our script it should look like this:
+
+```gdscript
+extends CharacterBody2D
+
+@export var Speed: float = 50
+
+func _ready():
+	pass
+
+func _physics_process(delta):
+	handleInput()
+	move_and_slide()
+
+func handleInput():
+	var moveDirection: Vector2 = Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
+	velocity = moveDirection * Speed
+```
+
+If you play the *PlayerMovement* (stage) scene, you can move your player using the arrow keys. But they're just sliding around. We'll animate in the next step.
 
 ### Player Animation
 
