@@ -15,4 +15,5 @@ are game worlds are populated with Tile Set graphics.
 
 ## Walkthrough
 * Open the scene **04-TimeMap/TileMap.tscn**
+
 _**ToDo: show how to find a tileset, load it into the game, and draw a background**_
