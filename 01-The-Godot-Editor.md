@@ -2,7 +2,9 @@
 
 [Godot Docs description of the editor features](https://docs.godotengine.org/en/4.0/getting_started/introduction/first_look_at_the_editor.html)
 
-[Interface Tour](https://www.kodeco.com/37604834-godot-4-getting-started#toc-anchor-002)
+[Interface Tour by Kodeco](https://www.kodeco.com/37604834-godot-4-getting-started#toc-anchor-002)
+
+[Interface Tour by Maker Tech](https://www.youtube.com/watch?v=0mUoRdYe0s4&list=PLMQtM2GgbPEVuTgD4Ln17ombTg6EahSLr&index=1)
 
 ## Walkthrough
 1. [Install the latest version of Godot](https://godotengine.org/download/windows/) (currently 4). If this fails, try the following:
