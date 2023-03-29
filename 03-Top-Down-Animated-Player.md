@@ -3,6 +3,8 @@
 
 ## Walkthrough
 
+![walkcrop](https://user-images.githubusercontent.com/771847/228681787-c9a0c5a1-2f53-4ab2-8d23-8ec80ed7ec98.gif)
+
 ### Player Prefab
 1. Open the scene **03-PlayerMovement/PlayerMovement.tscn**
 1. Open the 2D view
