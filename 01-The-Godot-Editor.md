@@ -4,7 +4,7 @@
 
 [Interface Tour by Kodeco](https://www.kodeco.com/37604834-godot-4-getting-started#toc-anchor-002)
 
-[Interface Tour by Maker Tech](https://www.youtube.com/watch?v=0mUoRdYe0s4&list=PLMQtM2GgbPEVuTgD4Ln17ombTg6EahSLr&index=1)
+[Interface Tour Video by Maker Tech](https://www.youtube.com/watch?v=0mUoRdYe0s4&list=PLMQtM2GgbPEVuTgD4Ln17ombTg6EahSLr&index=1)
 
 ## Walkthrough
 1. [Install the latest version of Godot](https://godotengine.org/download/windows/) (currently 4). If this fails, try the following:
