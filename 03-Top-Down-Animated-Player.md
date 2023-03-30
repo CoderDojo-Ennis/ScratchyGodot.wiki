@@ -5,55 +5,55 @@
 
 ![walkcrop](https://user-images.githubusercontent.com/771847/228681787-c9a0c5a1-2f53-4ab2-8d23-8ec80ed7ec98.gif)
 
-### Player Prefab
+### 🚶 Player Prefab
 1. Open the scene **03-PlayerMovement/PlayerMovement.tscn**
 1. Open the 2D view
 1. In the Scene panel, right-click and *Add Child Node*, and for the Node Type select *CharacterBody2D*. You can ignore the yellow warning triangle next to the node for now. But press F2 on the node (or right-click and select *rename*) and change the "CharacterBody2D" to "Player"
 1. Convert the player node to a *Prefab Scene* by right-clicking the node and selecting *Save Branch as Scene". This will let us edit the player object in isolation, and potentially add more than one of them into the main scene (stage). Click the *Edit Scene* button to begin editing the Player prefab scene.
-![image](https://user-images.githubusercontent.com/771847/228661162-79bd8d8f-6738-48b1-8e3c-736596aacc94.png)
+    ![image](https://user-images.githubusercontent.com/771847/228661162-79bd8d8f-6738-48b1-8e3c-736596aacc94.png)
 1. Right-click the Player node and add a child node with the type *Sprite 2D*
 1. In the Inspector panel click on the Texture dropdown and choose *Quick Load* and search for "bluewalk" and choose the one that ends with "BlueNinja/SeparateAnim/Walk.png"
 1. In the Inspector panel *Animation* section change the HFrames to 4 since the sprite sheet has 4 columns. And set VFrames to 4 for the 4 rows.
 
-### Player Movement
+### ▶️ Player Movement
 Time for some code! 
 1. In the Player prefab scene right click the root "Player" node and choose **Attach Node Script**.  In Godot, each node can have one script.  By default it will create a script based on the type of node. In this case it's a CharacterBody2D node, so it's going to create a character basic movement script.  Press **Create** to accept this.
 1. The code editor will open with the default script already in place. Unfortunately this won't do us any good, since it's actually the code for a side scrolling platformer character, not a top-down character.  So delete all of the code except for the first line.  The top line says ```extends CharacterBody2D``` This indicates the type of node the script is attached to.
 1. Our code is going to have 2 functions. The _ready function runs when the Player prefab is added to the stage.  And the _process function runs 60 times per second.  This is how they compare to a scratch script:
 
-![image](https://user-images.githubusercontent.com/771847/228667099-9a0f765b-4c3d-4fa6-b229-1fce0c19460b.png)
-```gdscript
-extends CharacterBody2D
+    ![image](https://user-images.githubusercontent.com/771847/228667099-9a0f765b-4c3d-4fa6-b229-1fce0c19460b.png)
+    ```gdscript
+    extends CharacterBody2D
 
-func _ready():
-	pass
+    func _ready():
+        pass
 
-func _physics_process(delta):
-	pass
-```
+    func _physics_process(delta):
+        pass
+    ```
 
-4. We'll make a function to process the keyboard input and move the player.  We'll also need to declare a Speed variable for the movement, and in the _physics_process() function we'll call the input function, and then call ```move_and_slide()``` to let the physics engine do it's job. When we add these to our script it should look like this:
+1. We'll make a function to process the keyboard input and move the player.  We'll also need to declare a Speed variable for the movement, and in the _physics_process() function we'll call the input function, and then call ```move_and_slide()``` to let the physics engine do it's job. When we add these to our script it should look like this:
 
-```gdscript
-extends CharacterBody2D
+    ```gdscript
+    extends CharacterBody2D
 
-@export var speed: float = 50
+    @export var speed: float = 50
 
-func _ready():
-	pass
+    func _ready():
+        pass
 
-func _physics_process(delta):
-	handleInput()
-	move_and_slide()
+    func _physics_process(delta):
+        handleInput()
+        move_and_slide()
 
-func handleInput():
-	var moveDirection: Vector2 = Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
-	velocity = moveDirection * speed
-```
+    func handleInput():
+        var moveDirection: Vector2 = Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
+        velocity = moveDirection * speed
+    ```
 
 If you play the *PlayerMovement* (stage) scene, you can move your player using the arrow keys. But they're just sliding around. We'll animate in the next step.
 
-### Create Directional Walk Animations
+### ⬅️➡️⬆️⬇️ Create Directional Walk Animations
 
 1. In the *Player* (prefab) scene, right click the *Player* root node and add a child with the type *AnimationPlayer* the same as we did last week in *02  Animation Player"
 1. We'll create 4 animations. One for each of our walk directions. And each will have 4 sprite frames.  Start by creating an animation named "WalkDown".
@@ -65,33 +65,33 @@ If you play the *PlayerMovement* (stage) scene, you can move your player using t
 1. Click on the 1st frame, and in the Inspector panel change X from 0 to 1. Do the same for the 3 other frames.
 1. Repeat the previous 2 steps for "WalkLeft" and "WalkRight". Use X=2 for the left frames, and X=3 for the right frames
 
-### Play the Correct Directional Animation
+### 🧭 Play the Correct Directional Animation
 
 1. Click on the **Script** button at the top to switch from 2D to Script mode.
 1. At line 4 of the script add this 
-```gdscript
-@onready var animationPlayer = $AnimationPlayer
-```
-This will make it so that our Player node that the script is attached to can interact with the AnimationPlayer inside of it.  We use the $ to signify that this is the name of a child node.
+    ```gdscript
+    @onready var animationPlayer = $AnimationPlayer
+    ```
+    This will make it so that our Player node that the script is attached to can interact with the AnimationPlayer inside of it.  We use the $ to signify that this is the name of a child node.
 
-3. Add a function that will play the correct animation based on the player's movement velocity. Like this:
-```gdscript
-func updateAnimation():
-	if velocity.length() == 0:
-		animationPlayer.pause()
-	elif velocity.x < 0:
-		animationPlayer.play("WalkLeft")
-	elif velocity.x > 0:
-		animationPlayer.play("WalkRight")
-	elif velocity.y < 0:
-		animationPlayer.play("WalkUp")
-	else:
-		animationPlayer.play("WalkDown")
-```
-4. Call that function inside the _physics_process function which should now look like this
-```gdscript
-func _physics_process(delta):
-	handleInput()
-	move_and_slide()
-	updateAnimation()
-```
+1. Add a function that will play the correct animation based on the player's movement velocity. Like this:
+    ```gdscript
+    func updateAnimation():
+        if velocity.length() == 0:
+            animationPlayer.pause()
+        elif velocity.x < 0:
+            animationPlayer.play("WalkLeft")
+        elif velocity.x > 0:
+            animationPlayer.play("WalkRight")
+        elif velocity.y < 0:
+            animationPlayer.play("WalkUp")
+        else:
+            animationPlayer.play("WalkDown")
+    ```
+1. Call that function inside the _physics_process function which should now look like this
+    ```gdscript
+    func _physics_process(delta):
+        handleInput()
+        move_and_slide()
+        updateAnimation()
+    ```
