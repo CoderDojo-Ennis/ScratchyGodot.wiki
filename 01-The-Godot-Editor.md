@@ -1,3 +1,6 @@
+
+![image](https://user-images.githubusercontent.com/771847/228747644-4872f6d1-7c69-4fad-978f-84340df7b169.png)
+
 ## Documentation
 
 [Godot Docs description of the editor features](https://docs.godotengine.org/en/4.0/getting_started/introduction/first_look_at_the_editor.html)
