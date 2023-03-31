@@ -10,5 +10,7 @@ Use the menu on the right to follow the steps in the learning path.
 
 ## 😲 Examples
 
+[Godot Showcase](https://godotengine.org/showcase/)
+
 ### 👾 Space Invaders
 Russ created a classic arcade [Space Invaders](https://www.youtube.com/watch?v=uGjgxwiemms) clone which is free to play and [published on Gotm](https://gotm.io/geekymonkey/spaceinvaders-godot) (click full screen).  [Source Code](https://github.com/GeekyMonkey/Godot-SpaceInvaders)
