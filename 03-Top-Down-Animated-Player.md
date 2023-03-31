@@ -80,7 +80,7 @@ Time for some code!
 
     If you play the *PlayerMovement* (stage) scene, you can move your player using the arrow keys with the stage background. But they're just sliding around. We'll animate in the next step.
 
-### ⬅️➡️⬆️⬇️ Create Directional Walk Animations
+### ➡️ Create Directional Walk Animations
 
 1. In the *Player* prefab scene (without the stage background), right click the *Player* root node and add a child with the type *AnimationPlayer* the same as we did last week in *02  Animation Player"
 1. We'll create 4 animations. One for each of our walk directions. And each will have 4 sprite frames.  Start by creating an animation by pressing the 
