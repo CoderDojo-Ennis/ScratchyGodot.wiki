@@ -7,6 +7,19 @@
 
 ![walkcrop](https://user-images.githubusercontent.com/771847/228681787-c9a0c5a1-2f53-4ab2-8d23-8ec80ed7ec98.gif)
 
+### ⚒️ Setup
+
+This GIT repository has an example project, full of game assets to get you started. We'll download it and install it as a Godot project.
+
+1. Download the source code from [this project's GIT repository](https://github.com/CoderDojo-Ennis/ScratchyGodot/archive/refs/heads/main.zip)
+1. Save it somewhere that's easy to get to and remember. Something like ```C:\Godot\```
+1. Open Godot and press the ![image](https://user-images.githubusercontent.com/771847/229192302-9e8dc7e9-7c68-4a26-b63e-8431a5afe08b.png) button on the top right
+1. Press the *Browse* button next to the *Project Path* Select the zip file that you saved above
+1. Press the *Browse* button next to the *Project Installation Path* and use the *Create Folder* button and enter the name *scratchy*, and then press *Select Current Folder*
+1. Press *Import and Edit*
+![image](https://user-images.githubusercontent.com/771847/229193893-a4c87641-929d-4cfc-a2f0-56f2396197e3.png)
+
+
 ### 🚶 Player Prefab
 1. Open the scene **03-PlayerMovement/PlayerMovement.tscn**
 1. Open the 2D view
