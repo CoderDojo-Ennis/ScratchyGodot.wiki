@@ -1,6 +1,8 @@
 ## Documentation
 [Godot 4 ARPG Tutorial by Maker Tech](https://www.youtube.com/playlist?list=PLMQtM2GgbPEVuTgD4Ln17ombTg6EahSLr) Videos 1-3
 
+[Godot Documentation](https://docs.godotengine.org/en/stable/tutorials/2d/2d_sprite_animation.html)
+
 ## Walkthrough
 
 ![walkcrop](https://user-images.githubusercontent.com/771847/228681787-c9a0c5a1-2f53-4ab2-8d23-8ec80ed7ec98.gif)
