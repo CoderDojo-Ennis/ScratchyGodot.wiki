@@ -7,6 +7,9 @@ This is a reference to help Scratch programmers find the equivalent features usi
 # ![image](https://user-images.githubusercontent.com/771847/229271291-cf886e76-479c-4e00-87de-94a282d1cb32.png) SOUND
 
 # ![image](https://user-images.githubusercontent.com/771847/229271285-0de0f6cf-5b7a-4dae-a76e-74417f1b5884.png) EVENTS
+| Scratch | Godot | Details |
+| --- | --- | --- |
+| ![image](https://user-images.githubusercontent.com/771847/229271454-0bae9406-c4ab-4d7d-af05-9d3917cf25b5.png) | class_name MySprite extends Sprite2D <br/>```func _ready:``` | Each script will have one _ready() function where you can put things to do at the start |
 
 # ![image](https://user-images.githubusercontent.com/771847/229271143-d2c968fd-0816-4ad8-aa82-9671ac695fab.png) CONTROL
 
