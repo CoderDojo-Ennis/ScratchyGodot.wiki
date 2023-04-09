@@ -10,6 +10,8 @@ Use the menu on the right to follow the steps in the learning path.
 
 ## 😲 Examples
 
+[Beat Invaders](https://www.youtube.com/watch?v=aiVMhCEgGLY)
+
 [Godot Showcase](https://godotengine.org/showcase/)
 
 ### 👾 Space Invaders
